@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Клавиатурная экспедиция Айтигеника</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main class="game-shell" aria-live="polite">
+      <div class="sky" aria-hidden="true">
+        <span class="snowflake snowflake-one">*</span>
+        <span class="snowflake snowflake-two">*</span>
+        <span class="snowflake snowflake-three">*</span>
+      </div>
+
+      <section class="game-container game-frame" id="gameContainer" tabindex="0">
+        <header class="top-bar">
+          <div class="brand">
+            <div class="robot-mini" aria-hidden="true">
+              <img id="robotMiniImage" alt="" />
+            </div>
+            <div>
+              <p class="eyebrow">Айтигеник</p>
+              <h1>Клавиатурная экспедиция</h1>
+            </div>
+          </div>
+          <div class="status-panel">
+            <div class="stat">
+              <span class="stat-label">Кристаллы</span>
+              <strong id="crystalCount">0</strong>
+            </div>
+            <div class="stat">
+              <span class="stat-label">Награды</span>
+              <strong id="rewardCount">0</strong>
+            </div>
+          </div>
+        </header>
+
+        <div class="map-strip" id="mapStrip" aria-label="Карта локаций"></div>
+
+        <div class="play-area">
+          <aside class="guide-card">
+            <div class="robot-large" aria-label="Айтигеник, зеленый робот-маскот">
+              <img id="robotLargeImage" alt="Айтигеник" />
+            </div>
+            <div class="speech" id="guideSpeech">
+              Привет! Я Айтигеник. Сегодня мы научимся дружить с клавиатурой.
+            </div>
+            <div class="helper-badge" id="helperBadge">Помощник: не выбран</div>
+          </aside>
+
+          <section class="screen-card" id="screenRoot"></section>
+        </div>
+
+        <div class="keyboard-help" role="note">
+          <span>Кликни по игре, если клавиши не работают.</span>
+          <span class="physical-keyboard-note">Для этой игры нужна настоящая клавиатура. Лучше играть на компьютере или ноутбуке.</span>
+        </div>
+      </section>
+
+      <div class="feedback" id="feedback" role="status"></div>
+    </main>
+
+    <script src="assets.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>
